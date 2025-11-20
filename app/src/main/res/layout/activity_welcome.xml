@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#F8F8FF"> <!-- Very Light Lavender/White Background -->
+
+    <!-- The Welcome Card Container (simulating a floating card look) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="30dp"
+        android:layout_margin="30dp"
+        android:gravity="center"
+        android:elevation="8dp"> <!-- Added elevation for a floating effect -->
+
+        <!-- Main Title TextView -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome to Purrfect Study"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#9C27B0"
+            android:fontFamily="sans-serif-light"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Cat-themed Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🐾 Pawsitive Habits Start Here 😽"
+            android:textSize="18sp"
+            android:textColor="#C77ED2"
+            android:fontFamily="sans-serif-medium"/>
+
+    </LinearLayout>
+
+</LinearLayout>

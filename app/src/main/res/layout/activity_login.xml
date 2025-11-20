@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFD6E8"> <!-- pastel pink background -->
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="30dp"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/loginTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🐱 Welcome, Furry Friend! 🐾"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#C77ED2"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- Username Input -->
+        <EditText
+            android:id="@+id/usernameInput"
+            android:hint="Username"
+            android:padding="16dp"
+            android:textColor="#4C4C4C"
+            android:textColorHint="#E1BEE7"
+            android:background="#FFEAF6"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="20dp"
+            android:inputType="textPersonName"/>
+
+        <!-- Password Input -->
+        <EditText
+            android:id="@+id/passwordInput"
+            android:hint="Password"
+            android:padding="16dp"
+            android:textColor="#4C4C4C"
+            android:textColorHint="#E1BEE7"
+            android:background="#FFF0F8"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="30dp"
+            android:inputType="textPassword"/>
+
+        <!-- Login Button -->
+        <Button
+            android:id="@+id/loginBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#FFB3D9"
+            android:paddingLeft="40dp"
+            android:paddingTop="14dp"
+            android:paddingRight="40dp"
+            android:paddingBottom="14dp"
+            android:text="Continue 🐱✨"
+            android:textColor="#A8A1EB" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+
+

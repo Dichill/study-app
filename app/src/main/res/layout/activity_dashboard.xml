@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFE6F2"> <TextView
+    android:id="@+id/welcomeTxt"
+    android:text="PURRFECT STUDY!"
+    android:textSize="32sp"
+    android:textStyle="bold"
+    android:textColor="#C77ED2"
+    android:fontFamily="sans-serif-condensed-light"
+    android:layout_marginBottom="40dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/flashcardBtn"
+        android:text="Purr-fect Flashcards"
+        android:textColor="#FF69B4"
+        android:textStyle="bold"
+        android:background="#F2C7F7"
+        android:padding="18dp"
+        android:layout_marginBottom="25dp"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        app:textAllCaps="false" />
+
+    <Button
+        android:id="@+id/notesBtn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        app:textAllCaps="false" android:background="#FFB3D9"
+        android:padding="18dp"
+        android:text="Paw-cos Notes 📔"
+        android:textColor="#F066B1"
+        android:textStyle="bold" />
+
+</LinearLayout>

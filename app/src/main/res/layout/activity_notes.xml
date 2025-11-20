@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="top|center_horizontal"
+    android:background="#FFD6E8"> <!-- Soft pastel pink background -->
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/noteTitleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📔 Feline Focus Notes"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#C77ED2"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Note Title Input -->
+    <EditText
+        android:id="@+id/noteTitleInput"
+        android:hint="Note Title (e.g., Cat Anatomy)"
+        android:padding="16dp"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#4C4C4C"
+        android:textColorHint="#E1BEE7"
+        android:background="#FFEAF6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:inputType="textCapSentences"/>
+
+    <!-- Note Content Input (The main notes area) -->
+    <EditText
+        android:id="@+id/noteContentInput"
+        android:hint="Start purr-sonalizing your notes here..."
+        android:minHeight="350dp"
+        android:gravity="top"
+        android:padding="16dp"
+        android:textSize="18sp"
+        android:textColor="#4C4C4C"
+        android:textColorHint="#E1BEE7"
+        android:background="#FFF0F8"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Save Button -->
+    <Button
+        android:id="@+id/saveNoteBtn"
+        android:text="Save Note 🐾"
+        android:textColor="#4C4C4C"
+        android:paddingLeft="40dp"
+        android:paddingRight="40dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:background="#FFB3D9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

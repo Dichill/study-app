@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="#FFE6F2"> <!-- soft pastel pink background -->
+
+    <!-- Title and Counter -->
+    <TextView
+        android:id="@+id/reviewTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Paw-some Quiz Time! 🧠"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#C77ED2"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/cardCountText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Card 1 of 5"
+        android:textSize="16sp"
+        android:textColor="#888888"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- 1. FLIPPABLE CARD AREA (The main focus) -->
+    <!-- CardView provides rounded corners and elevation -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardContainer"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="10dp"
+        android:layout_marginBottom="30dp"
+        android:foreground="?android:attr/selectableItemBackground">
+
+        <!-- FrameLayout to stack the Question and Answer TextViews for flipping -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- Question Side (Visible by default) -->
+            <TextView
+                android:id="@+id/cardQuestion"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:padding="24dp"
+                android:text="Tap to see the answer!"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#4C4C4C"
+                android:background="#C7F7C7" /> <!-- Light green -->
+
+            <!-- Answer Side (Hidden by default) -->
+            <TextView
+                android:id="@+id/cardAnswer"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:padding="24dp"
+                android:text="Answer goes here."
+                android:textSize="20sp"
+                android:textColor="#FFFFFF"
+                android:background="#C77ED2"
+                android:visibility="gone" /> <!-- Dark purple/pink -->
+
+        </FrameLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- 2. CONTROL BUTTONS -->
+    <Button
+        android:id="@+id/flipCardBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Flip Card 🔄"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#FF69B4"
+        android:layout_marginBottom="20dp"
+        app:cornerRadius="10dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/prevCardBtn"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Previous 👈"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:backgroundTint="#F2C7F7"
+            android:layout_marginEnd="10dp"
+            app:cornerRadius="10dp"/>
+
+        <Button
+            android:id="@+id/nextCardBtn"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Next 👉"
+            android:textColor="#4C4C4C"
+            android:textStyle="bold"
+            android:backgroundTint="#F2C7F7"
+            app:cornerRadius="10dp"/>
+
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Study App</string>
+    <string name="card_count_format">%d / %d</string>
+</resources>
